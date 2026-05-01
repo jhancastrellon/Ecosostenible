@@ -1,0 +1,41 @@
+# ── Secretos y configuración local ───────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Python (backend futuro) ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+venv/
+.venv/
+env/
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ── Dependencias Node (si se agregan herramientas de build) ───────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ── IDEs y editores ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+
+# ── Sistema operativo ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs y temporales ─────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
